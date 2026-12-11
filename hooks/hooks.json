@@ -1,0 +1,28 @@
+{
+  "description": "delegation-guard: route grunt work to haiku/sonnet subagents, enforce it on big tasks",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/delegation_guard.py\" || python \"${CLAUDE_PLUGIN_ROOT}/hooks/delegation_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/delegation_guard.py\" || python \"${CLAUDE_PLUGIN_ROOT}/hooks/delegation_guard.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

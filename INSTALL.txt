@@ -1,0 +1,26 @@
+delegation-guard - install (about 1 minute)
+
+Keeps your main model (Opus) on understanding, planning and design, and sends
+searching, reading, verifying and mechanical edits to cheap haiku/sonnet
+subagents. Roblox Studio MCP tools are already set up.
+
+Needs: Claude Code, and Python 3 on PATH (check: python --version).
+
+1. Unzip this folder somewhere permanent, e.g. C:\Users\<you>\delegation-guard
+   (do not delete it afterwards; Claude Code runs the hook from there).
+
+2. In Claude Code, run these two commands (use your real path):
+
+   /plugin marketplace add C:\Users\<you>\delegation-guard
+   /plugin install delegation-guard@delegation-guard
+
+3. Start a new session. Done.
+
+Check it works: give a big prompt, or "docs/handoffs/<file>.md continue".
+Claude should plan, then spawn Explore (haiku) / general-purpose (sonnet)
+subagents. If it does too many reads itself, the hook blocks it until it delegates.
+
+Turn off for one prompt: put #inline in the prompt.
+Turn off in one project: create an empty file <project>\.claude\no-delegate
+Tweak budgets / tools: see README.md ("Configure").
+Run tests: python tests\test_hook.py

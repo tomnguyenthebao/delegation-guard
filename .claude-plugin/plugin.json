@@ -1,0 +1,7 @@
+{
+  "name": "delegation-guard",
+  "version": "0.1.0",
+  "description": "Keep your main model (e.g. Opus) on interpreting, planning and design. Routes search, reading, verification and mechanical edits to haiku/sonnet subagents, and enforces it on handoffs and big prompts. Works with any MCP server.",
+  "license": "MIT",
+  "keywords": ["hooks", "subagents", "delegation", "cost", "mcp"]
+}

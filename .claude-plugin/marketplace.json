@@ -1,0 +1,11 @@
+{
+  "name": "delegation-guard",
+  "owner": { "name": "ntbduy2512" },
+  "plugins": [
+    {
+      "name": "delegation-guard",
+      "source": "./",
+      "description": "Route grunt work to haiku/sonnet subagents and enforce it on big tasks. Works with any MCP server."
+    }
+  ]
+}

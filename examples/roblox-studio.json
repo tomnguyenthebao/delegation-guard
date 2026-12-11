@@ -1,0 +1,7 @@
+{
+  "_comment": "Copy to <project>/.claude/delegation-guard.json. Studio edits run alongside Play tests, so they use the larger action budget instead of the edit budget.",
+  "mcp": {
+    "read_tools": ["mcp__studio-context__query", "mcp__studio-context__read"],
+    "action_tools": ["mcp__Roblox_Studio__multi_edit", "mcp__studio-context__edit_batch"]
+  }
+}

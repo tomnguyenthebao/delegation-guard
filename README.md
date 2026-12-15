@@ -11,7 +11,7 @@ their names, and you can override that per project.
 ## Install
 
 ```
-/plugin marketplace add ntbduy2512/delegation-guard
+/plugin marketplace add tomnguyenthebao/delegation-guard
 /plugin install delegation-guard@delegation-guard
 ```
 
